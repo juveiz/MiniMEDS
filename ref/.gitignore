@@ -1,0 +1,5 @@
+.*.swp
+AGENTS.md
+*.d
+*.o
+flv_bench
