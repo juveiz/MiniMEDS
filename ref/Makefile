@@ -76,7 +76,7 @@ run: all
 	./$(BIN)
 
 clean:
-	rm -f test_algo3 test_corankone test_mini time_mini bench_keygen bench_sign bench_verify *.o *.d $(OBJS) $(DEPS)
+	rm -f test_algo3 test_corankone test_mini time_mini cross_test bench_keygen bench_sign bench_verify *.o *.d $(OBJS) $(DEPS)
 
 # Include generated dependency files if they exist
 -include $(DEPS)
